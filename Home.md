@@ -132,5 +132,10 @@ tiene 7 niveles:
 •	Los niveles inferiores definen el medio físico, como colocar los bits en las tarjetas de datos y el cable de red, mientras que los superiores definen como tienen acceso las aplicaciones a los servicios de comunicación.
 •	Los niveles están separados por limites llamados interfaces, las peticiones pasan de un nivel a otro por medio de la interfaz
 
+***
+## Direcciones IP
+Permite identificar cada equipo dentro de una red o una red de redes.
+Una vez se identifica el emisor y el receptor, se debe determinar en que forma se van a enviar los mensajes y la ruta que deben seguir.
 
+### la versión 4 del protocolo IP es la más utilizada actualmente por las organizaciones,  
 
