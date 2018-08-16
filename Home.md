@@ -100,4 +100,37 @@ Cada capa es un nivel diferente de abstracción entre el lo físico como los cab
 * Nombre de dominio: Nombre único que identifica a un sitio web
 * Puerto: es una interfaz que permite comunicarse con un programa a través de una red.
 ***
+## OSI (Open Systems Interconnection)
+> es un modelo de referencia para la interconexión de sistemas abiertos, se convirtió en un estándar internacional que sirve como guia para la conectividad en red.
+tiene 7 niveles:
+***
+## Niveles OSI
+1. Nivel de aplicación: es el  que el usuario utiliza para interactuar con el software y hardware en la red, este se encarga de los servicios como:
+* transferencia de archivos
+* conexión remota a otros sistemas
+* correo electrónico
+
+2. Nivel de presentación: (traductor de red), éste se encarga del formato con el cual los mensajes se intercambian en el proceso, desde el emisor el convierte el mensaje en un formato intermedio, luego desde el receptor el los convierte en un formato útil para el nivel de aplicación de ese equipo, asi el usuario no se da cuenta en las diferencias de longitud de palabra, distintos caracteres, o diferentes formas de representación de información.
+
+### Aquí se puede hacer la compresión de datos, para minimizar el número de datos que se deben transmitir. 
+
+3.	Nivel de sesión: las sesiones se establecen cuando un equipo necesita recursos informáticos de otro, es una interfaz entre usuario y la red, gestionando la conexión de procesos remotos, además reconoce nombres y funciones para permitir que dos aplicaciones se conecten por la red.
+
+### Aquí también se lleva a cabo el control de dialogo, controlando que lado transmite cuándo y por cuanto tiempo transmite
+
+4.	Nivel de transporte: Establece controla y libera las conexiones de transporte, la unidad de datos que manejan son los PAQUETES O SEGMENTOS, aquí se aísla las capas más altas de los detalles de la comunicación, proporciona un canal libre de errores, aquí se divide mensajes grandes en paquetes y estos se ponen en otro paquete mejorando la eficiencia sobre la red. También está presente en la solución de problemas con la transmisión y recepción de paquetes
+
+### El control de flujo: consiste en que los equipos transmitan la información a la misma velocidad, para que un equipo rápido no sature a un equipo más lento
+
+5.	Nivel de red (3): se encarga del direccionamiento de mensajes y convierte las direcciones y nombre lógicos en direcciones físicas, define el enrutamiento desde el equipo de origen al destino, aquí la unidad de información que maneja son los datagramas, aquí las direcciones lógicas identifican un equipo en la red.
+
+6.	Nivel de enlace (2): la unidad de transmisión que maneja son las tramas, y proporciona una transmisión libre de errores. En el emisor envía los datos desde el nivel de red al nivel físico, y en el receptor empaqueta los bits en tramas, este proporciona la transferencia sin errores de tramas de un equipo a otro, al enviar la trama se espera una confirmación del receptor, además hace supervisión física, corrige y retransmite.
+* TRAMA: estructura lógica que contiene datos
+
+7.	Nivel físico (1):  crea el circuito físico para que la información se mueva a través de él, la unidad de información que maneja son bits, se encarga esencialmente de transmitir los bits de un equipo a otro, además se especifican características físicas, eléctricas y funcionales, descripción de cables y conectores número de pines o la técnica de transmisión
+
+•	Los niveles inferiores definen el medio físico, como colocar los bits en las tarjetas de datos y el cable de red, mientras que los superiores definen como tienen acceso las aplicaciones a los servicios de comunicación.
+•	Los niveles están separados por limites llamados interfaces, las peticiones pasan de un nivel a otro por medio de la interfaz
+
+
 
