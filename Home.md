@@ -196,7 +196,6 @@ Los modelos TCP/IP, OSI y sus protocolos no son del todo perfectos:
 
 Se utilizan medidas métricas en lugar de las inglesas, al igual que en las ciencias de la computación.
 
-![https://3.bp.blogspot.com/-qHZ0E_SBD2U/WCJUnLe5XgI/AAAAAAAAAIA/4FnZhiO0XwUD6I6PM4Al6ZoTV6g89DQFgCLcB/s640/prefijos%2Bsistema%2Binternacional%2Bde%2Bunidades.jpg](https://2.bp.blogspot.com/-riA2Do6GXYU/WSSrbpXOUKI/AAAAAAAAANM/HJ6FOF13qxIh-bFazNmuo62x2Lkyyo5BQCLcB/s400/Tabla.%2BMultiplos%2By%2BSubmultiplos%2Bpara%2BUnidades%2Ben%2Bel%2BSI.png)
 
 ***
 
