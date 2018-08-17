@@ -196,6 +196,7 @@ Los modelos TCP/IP, OSI y sus protocolos no son del todo perfectos:
 
 Se utilizan medidas métricas en lugar de las inglesas, al igual que en las ciencias de la computación.
 
+![https://www.google.com.co/url?sa=i&source=images&cd=&ved=2ahUKEwiO1IGgnPXcAhUS6KQKHZSFCZ4QjRx6BAgBEAU&url=http%3A%2F%2Faulamaxtucanal.blogspot.com%2F2017%2F05%2Ftabla-multiplos-y-submultiplos-para.html&psig=AOvVaw02ldLMeneW-9YO4m7PguKp&ust=1534634083635331](https://www.google.com.co/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj19f_Nm_XcAhWBLewKHaYiDR0QjRx6BAgBEAU&url=http%3A%2F%2Fmetrologiasinfronteras.blogspot.com%2F2016%2F11%2Fsistema-metrico-decimal.html&psig=AOvVaw02ldLMeneW-9YO4m7PguKp&ust=1534634083635331)
 
 ***
 
