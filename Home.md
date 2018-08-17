@@ -139,30 +139,30 @@ Una vez se identifica el emisor y el receptor, se debe determinar en que forma s
 
 ### la versión 4 del protocolo IP es la más utilizada actualmente por las organizaciones,  
 ***
-### 1.4.4  Comparación de los modelos de referencia OSI y TCP/IP
+## 1.4.4  Comparación de los modelos de referencia OSI y TCP/IP
 
-Ambos se basan en el concepto de una pila de protocolos independientes.
+> Ambos se basan en el concepto de una pila de protocolos independientes.
 En ambos modelos las capas por encimas de las de transporte incluyéndola se encuentran ahí para proporcionar un servicio de transporte independiente de la red, de extremo a extremo, para los procesos que desean comunicarse.
 
 Hay 3 conceptos básicos para el modelo OSI:
 
-•	Servicios
-•	Interfaces
-•	Protocolos
+*	Servicios
+*	Interfaces
+*	Protocolos
 
 En OSI cada capa desempeña ciertos servicios para la capa que está por encima de ella.
 
-La interfaz de una capa indica a los procesos superiores cómo pueden acceder a ella.
+La **interfaz** de una capa indica a los procesos superiores cómo pueden acceder a ella.
 La capa es la que debe decidir qué protocolos de iguales utilizar, puede utilizar cualquiera de los protocolos.
 
-OSI se puede cambiar a medida que la tecnología cambia, haciéndolo en cierta forma mejor que TCP/IP.
+OSI se **puede cambiar a medida que la tecnología cambia**, haciéndolo en cierta forma mejor que TCP/IP.
 
-La capa de enlace anteriormente sólo trabajaba con redes pto a pto.  Primero se creo el modelo OSI y luego se implementó en las redes.
+> La capa de enlace anteriormente sólo trabajaba con redes pto a pto.  Primero se creo el modelo OSI y luego se implementó en las redes.
 Con TCP/IP sucedió lo contrario, pues primero llegaron los protocolos y luego su descripción, el único problema era que el modelo no encajaba en alguna otra pila de protocolos.
 
 El modelo OSI posee 7 capas, el TCP/IP posee 4 . Ambos poseen capas de (inter)red, transporte y aplicación, pero las demás son distintas.
 
-El modelo OSI soporta ambos tipos de comunicación en la capa de red, pero sólo la comunicación
+> El modelo OSI soporta ambos tipos de comunicación en la capa de red, pero sólo la comunicación
 orientada a conexión en la capa de transporte, en donde es más importante (ya que el servicio
 de transporte es visible a los usuarios).
 
@@ -174,19 +174,21 @@ Los modelos TCP/IP, OSI y sus protocolos no son del todo perfectos:
 
 Los modelos TCP/IP, OSI y sus protocolos no son del todo perfectos:
 
-•	Mala sincronización: El tiempo en el cual establece un estándar es absolutamente imprescindible para su éxito.
-•	Mala tecnología: tanto el modelo como los protocolos tienen fallas.
-•	Malas Implementaciones: Al ser un modelo robusto, sus implementaciones fueron lentas, pesadas y enormes.
-•	Malas políticas: ya se había adoptado el TCP/IP en muchos sistemas
+### MODELO OSI:
+
+*	Mala sincronización: El tiempo en el cual establece un estándar es absolutamente imprescindible para su éxito.
+*	Mala tecnología: tanto el modelo como los protocolos tienen fallas.
+*	Malas Implementaciones: Al ser un modelo robusto, sus implementaciones fueron lentas, pesadas y enormes.
+*	Malas políticas: ya se había adoptado el TCP/IP en muchos sistemas
 
 
 
-Modelo TCP/IP:
+### Modelo TCP/IP:
 
-•	El modelo no diferencia con claridad los conceptos de servicios, interfaces y protocolos.
-•	No es general, lo que lo hace muy poco útil para describir cualquier pila de protocolos.
-•	La capa de enlace no es una capa como tal, es una interfaz entre las capas de red y de enlace de datos.
-•	No distingue la capa física y la de enlace de datos, la capa física comprende las características de transmisión del cable de cobr, la fibra óptica y la comunicación inalámbrica, la capa de enlace de datos es delimitar el inicio y el fin de las tramas, además de transmitirlas de extremo a extremo con cierto grado de confiabilida
+*	El modelo no diferencia con claridad los conceptos de servicios, interfaces y protocolos.
+*	No es general, lo que lo hace muy poco útil para describir cualquier pila de protocolos.
+*	La capa de enlace no es una capa como tal, es una interfaz entre las capas de red y de enlace de datos.
+*	No distingue la capa física y la de enlace de datos, la capa física comprende las características de transmisión del cable de cobre, la fibra óptica y la comunicación inalámbrica, la capa de enlace de datos es delimitar el inicio y el fin de las tramas, además de transmitirlas de extremo a extremo con cierto grado de confiabilida
 
 ***
 
@@ -195,8 +197,17 @@ Modelo TCP/IP:
 Se utilizan medidas métricas en lugar de las inglesas, al igual que en las ciencias de la computación.
 
 
+***
 
-Kilo es  2^10 (1024) en lugar de 10^3 1000 ya que las memorias son siempre una potencia de 2, por ende una memoria de 1 KB contiene 1024 Bytes, no 1000 bytes.
+
+
+> Kilo es  2^10 (1024) en lugar de 10^3 1000 ya que las memorias son siempre una potencia de 2, por ende una memoria de 1 KB contiene 1024 Bytes, no 1000 bytes.
 El Byte es una unidad de 8 bits (1,0)
 1 kbps 1000 bits por segundo
 1 Mbps 10000000 bits por segundo
+***
+***
+
+***
+
+***
