@@ -82,14 +82,14 @@ En el vacío, todas las ondas electromagnéticas viajan a la misma velocidad: **
 ***
 En el cobre o la fibra, la velocidad baja a casi 2/3 de este valor y se vuelve ligeramente dependiente de la frecuencia.
 La relación fundamental entre f, λ y c (en el vacío) es :  f.λ = c
-
+## Espectro disperso
 Segunda forma de **espectro disperso**: Espectro disperso de secuencia direccional la cual utiliza una secuencia de códigos para dispersar los datos sobre una banda de frecuencia ancha.
 Su uso comercial es muy popular como una forma espectralmente eficiente de permitir que múltiples señales compartan la misma banda de frecuencia.
 
 pueden recibir distintos códigos, un método conocido como CDMA (Acceso Múltiple por División de Código, del inglés Code Division Multiple Access)
 *	CDMA forma la base de las redes de telefonía móvil 3G y también se utiliza en sistemas GPS 
-
-Un** tercer método de comunicación** con una banda más ancha es la comunicación **UWB** (Banda Ultra-Ancha). La UWB envía una serie de pulsos rápidos, los cuales varían sus posiciones para comunicar la información.
+## UWB (Banda - ultra ancha)
+Un **tercer método de comunicación** con una banda más ancha es la comunicación **UWB** (Banda Ultra-Ancha). La UWB envía una serie de pulsos rápidos, los cuales varían sus posiciones para comunicar la información.
 *	UWB se define como señales que tienen un ancho de banda de por lo menos 500 MHz o de al menos 20% de la frecuencia central de su banda de frecuencia.
 *	la UWB tiene muy poca energía en cualquier frecuencia dada cuando se utiliza para **la transmisión de corto rango**
 *	se utiliza en redes PAN (red de área personal) inalámbricas que operan hasta a 1 Gbps
