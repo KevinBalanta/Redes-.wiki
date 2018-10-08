@@ -28,7 +28,8 @@ El paquete java.net contiene 3 clases que ayudan a la escritura de programas jav
 
 Diferencias de la implementción de comunicación Cliente/Servidor utilizando TCP Y UDP:
 
-1) Al utilizar UDP no se cuenta con un "canal" confiable de comunicaciones
+1) Al utilizar UDP no se cuenta con un "canal" confiable de comunicaciones 
+
 
 
 
