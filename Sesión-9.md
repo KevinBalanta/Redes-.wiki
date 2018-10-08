@@ -133,9 +133,9 @@ se sobreescribe, adicionando el código que se quiere ejecutar.
 es el encargado de separar los recursos necesarios para la ejecución del hilo
 *	static void sleep(long miliseg)
 *	boolean isAlive()
-*	final void join()
+*	final void join(): **obliga al hilo principal a esperar el hilo que invocó éste método**
 *	final synchronized void join(long miliseg)
-*	void interrupt() 
+*	void interrupt(): sólo genera un interrumpted exception cuando el hilo está sleep
 *	static boolean interrupted()
 *	boolean isInterrupted()
 *	boolean isInterrupted(boolean clearInterrupted)
