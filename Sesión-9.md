@@ -188,4 +188,5 @@ Se puede arrojar una excepción IllegalThreadStateException si se invoca un mét
 > Un hilo no trabaja continuamente, ya que puede estar en estado bloqueado para dar a otros hilos la posibilidad de que hagan sus trabajos, y no se da cuenta si debe terminar, aquí es donde el método interrupt() entra en acción.
 Un hilo interrumpido debe decidir cómo reacciona frente a la interrupción, dando las instrucciones en la parte del catch.
 UN HILO DEBE DE ESTAR DORMIDO PARA QUE SE PRODUZCA LA INTERRUMPED EXCEPTION
-
+***
+Agregarle synchroized a un método hace que no pueda ser modificado por más de uno a la vez
