@@ -93,6 +93,6 @@ el método receive va a utilizar un DatagramPacket vacío ("buzon de entrada") e
 
 * int getPort(): Devuelve el puerto al cual está conectado el DatagramSocket, o -1.
 
-
+Además de los métodos adicionales para modificar los valores por defecto que esté utilizando el protocolo UDP 
 
 
