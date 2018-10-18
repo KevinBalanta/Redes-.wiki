@@ -93,6 +93,15 @@ el método receive va a utilizar un DatagramPacket vacío ("buzon de entrada") e
 
 * int getPort(): Devuelve el puerto al cual está conectado el DatagramSocket, o -1.
 
+
+Existen diversos protocolos que usan UDP:
+
+* Real Time Streaming Protocol(RTSP): este protocolo es usado para el control del media Streaming.
+* Routing Information Protocol(RIP): determina la ruta que es usada para transmitir paquetes
+* Domain Name System(DNS): este protocolo busca un nombre de dominio de internet y retorna su dirección IP
+* Network Time Protocol(NTP): este protocolo sincroniza relojes en internet
+
+
 Además de los métodos adicionales para modificar los valores por defecto que esté utilizando el protocolo UDP 
 
 
