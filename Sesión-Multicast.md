@@ -11,7 +11,7 @@ Además de la clase DatagramSocket, el paquete java.net también provee la clase
 * punto a punto: donde los mensajes son enviados directamente desde un equipo origen a un destino específico.
 * Broadcast: donde los mensajes son enviados desde el origen hacia todos los host conectados en la red. TCP soporta broadcasting, pero éste está limitado a la red local o subred.
 
-la transmisión **multicast** es un punto intermedio, ya que permite la transmisión desde el origen hacia una cantidad de host limitada, es decir, no lo envía hacia todos los host de la red.
+> la transmisión **multicast** es un punto intermedio, ya que permite la transmisión desde el origen hacia una cantidad de host limitada, es decir, no lo envía hacia todos los host de la red.
 
 IP soporta el servicio Multicast, utilizando las direcciones IP de clase D, las cuales se encuentran en el rango de 224.0.0.0 a 239.255.255.255. Cada una de estas direcciones identifica a un grupo de computadoras.
 ***
