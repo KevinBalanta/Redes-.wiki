@@ -3,9 +3,10 @@
 Además de la clase DatagramSocket, el paquete java.net también provee la clase MulticastSocket. La cual es utilizada para escuchar los paquetes que el servidor envía en modo multicast hacia múltiples clientes.
 
 ***
-##¿Qué es MultiCast?
 
-para la transmisión de mensajes a través de una red de comunicaciones, existen 2 tipos principales:
+## ¿Qué es MultiCast?
+
+> para la transmisión de mensajes a través de una red de comunicaciones, existen 2 tipos principales:
 
 * punto a punto: donde los mensajes son enviados directamente desde un equipo origen a un destino específico.
 * Broadcast: donde los mensajes son enviados desde el origen hacia todos los host conectados en la red. TCP soporta broadcasting, pero éste está limitado a la red local o subred.
