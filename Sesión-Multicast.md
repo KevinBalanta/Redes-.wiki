@@ -37,7 +37,7 @@ para implementar la transmisión tipo Multicast, java utiliza la clase Multicast
 
 Un MulticastSocket equivale a un DatagramSocket con capacidades adicionales para unirse a los **grupos** de otros equipos multicast en internet.
 ***
-# Constructores:
+## Constructores:
 
 * MulticastSocket()throws IOException: crea un socket multicast, pero utiliza un puerto aleatorio para su funcionamiento.
 * MulticastSocket(int puerto)throws IOException: crea un socket multicast y lo asocia a un puerto especifico.
