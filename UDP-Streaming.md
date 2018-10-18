@@ -17,9 +17,7 @@ la declaración de el AudioUDPServer es la siguiente. Usa una TargetDataLine ins
 > public class AudioUDPServer{
    private final byte audioBuffer[] = new byte[1000];
    private TargetDataLine targetDataLine;
-
    public AudioUDPServer(){
-
        setupAudio();
        broadcastAudio();
 }
@@ -27,8 +25,8 @@ la declaración de el AudioUDPServer es la siguiente. Usa una TargetDataLine ins
 public static void main(String[] args){
    new AudioUDPServer();
 }
-
 }
+
 ***
 
 el siguiente es el método getAudioFormat, que es **usado en ambos** en el cliente y en el servidor **para especificar el audio-stream caracteristicas** . La señas analoga del audio es configurada en 1600 veces por segundo. cada sample es configurada a 16-bit-number. La variable de los canales es asignada en 1, significa que el audio es mono. el orden de los bytes en el sample es importante configurarlo a big endian.
@@ -44,4 +42,21 @@ el siguiente es el método getAudioFormat, que es **usado en ambos** en el clien
 
 Big endian y little endian se refiere al orden de los bytes. Big endian significa que el byte más significativo de una palabra es guardado en la dirección más pequeña de la memoria y el byte menos significante en la dirección más grande de memoria. Little endian es el orden al reves. diferentes arquitecturas de computadores utilizan ordenes diferentes.
 
+***
+El método **setupAudio** inicializa el audio. La clase DataLine.Info usa la información del formato de audio para crear una linea de representación de audio. El método getLine de la clase AudioSystem retorna una linea de dato correspondiente al microfono. la linea se abre y empieza:
+
+> private void setupAudio() {
+   try{
+       AudioFormat audioFormat = getAudioFormat();
+       DataLine.Info dataLineInfo = new DataLine.Info(TargetDataLine.class, audioFormat);
+targetDataLine = (TargetDataLine) AudioSystem.getLine(dataLineInfo);
+targetDataLine.open(AudioFormat);
+targetDataLine.start();
+}catch(Exception e){
+e.printStackTrace();
+System.exit(0);
+}
+}
+
+   
 
